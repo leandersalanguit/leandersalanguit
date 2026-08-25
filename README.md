@@ -11,26 +11,19 @@ I am a **Computer Engineering** student at **Mapúa University** with an IT oper
 - 🎓 **Education:** B.S. in Computer Engineering at Mapúa University (Expected Nov 2027)
 - 💡 **Focus Areas:** Software Engineering, API Architecture, System Design, and Automation
 - 🛠️ **Experience:** IT Support Specialist (2025 - Present) — experienced in debugging, diagnostic logging, defect reporting, and system migrations.
-  
+
 ---
 
-### 🛠️ Tech Stack & Skills
+### 🚀 Current Projects
 
-#### Languages & Core Technologies
-`C++` `Python` `JavaScript` `TypeScript` `SQL` `Go` `HTML5/CSS3` `PostgreSQL` `MySQL` `Redis` `Linux CLI` `TCP/IP` `Git/GitHub`
+#### **Support Shift Hub**
+*A high-performance operational workspace, shift logger, and resource management dashboard engineered for technical support teams and shift leads.*
 
-#### Development & System Tools
-`Docker` `GitHub Actions (CI/CD)` `Postman` `Nginx` `Linux Server Administration` `Visual Studio` `AWS / Cloudflare Basics`
-
-#### Engineering Foundations
-- Object-Oriented Programming (OOP) & SOLID Principles
-- Data Structures & Algorithms (DSA)
-- RESTful API Design & System Architecture
-- Design Patterns (Singleton, Factory, Observer)
-- Relational Database Design & Normalization
-- Operating System Concepts (Concurrency, Multithreading, Memory Management)
-- Test-Driven Development (TDD) & Unit Testing
-- Custom Scripting & Automation
+- **Stack:** React 18, TypeScript, Tailwind CSS, Supabase (Auth, PostgreSQL, Realtime, Audit Tables), Google Apps Script (Google Sheets API), SheetJS (`xlsx`)
+- **Authentication & Security:** Supabase Auth gatekeeping with handle normalization, enforced first-time password resets, and automatic verified agent identity locking on interaction logs.
+- **Real-Time Data & Audit Trails:** Real-time multi-agent WebSocket synchronization with hybrid local storage caching alongside immutable, snapshot-based audit tables (`interaction_edits_audit` and `deleted_interactions_audit`) for tamper-proof change tracking.
+- **Parallel Master Sync:** Asynchronous background replication to a Master Google Sheet via Google Apps Script with automated monthly tab generation, hidden UUID columns for in-place modifications, and PHT timestamping.
+- **Operational Tools & Exports:** Live shift analytics dashboard (daily KPIs, resolution rates, chat vs. phone metrics), centralized 20+ product marketing directory, OWASP-sanitized CSV exports, and dynamic Excel reporting.
 
 ---
 
