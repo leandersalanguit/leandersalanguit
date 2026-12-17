@@ -15,7 +15,7 @@ I am a **Computer Engineering** student at **Mapúa University** with an IT oper
 
 ### Current Projects
 
-#### **Support Operations Hub** [Proprietary: Completed | Open Source: [Demo Version Deployed](https://github.com/leandersalanguit/support-operations-hub)]
+#### **Support Operations Hub** [Proprietary: Completed | Open Source: [Demo Version Deployed](https://leandersalanguit.github.io/support-operations-hub/)]
 
 *A resilient, modern, high-performance customer interaction logging, shift tracking, and client operations hub engineered for 24/7 technical support teams, shift leads, and support agents.*
 
